@@ -1,4 +1,4 @@
-# ![Banner](lucaskoeppgd.rated-layouts/resources/RL_Sheet/RL_title.png)
+![Banner](lucaskoeppgd.rated-layouts/resources/RL_Sheet/RL_title.png)
 
 ---
 
